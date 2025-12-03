@@ -1,0 +1,18 @@
+# 個人設定・控除情報
+# 行頭が#の行は無視されます。
+# key, value, descriptionの形式で入力してください。
+key,value,description
+target_year,2024,計算対象の年
+birth_year,1990,生まれ年（介護保険の適用判定:40歳以上など）
+dependents_count,0,扶養親族の数（配偶者を除く）
+has_spouse,False,控除対象配偶者がいるかどうか(True/False)
+is_single_parent,False,ひとり親かどうか(True/False)
+location_prefecture,Tokyo,居住都道府県（健康保険料率の参考用。現在は計算ロジック簡略化のためTokyo標準を使用）
+monthly_prescribed_hours,160,月の所定労働時間（残業単価の計算に使用）
+furusato_nozei_planned,30000,今年のふるさと納税予定額（円）
+ideco_monthly,10000,iDeCo(個人型確定拠出年金)の月額掛金（円）
+life_insurance_yearly,0,生命保険料の年間支払額（円）
+earthquake_insurance_yearly,0,地震保険料の年間支払額（円）
+medical_expense_deduction,0,医療費控除見込み額（円）
+housing_loan_deduction,0,住宅ローン控除見込み額（円・税額控除）
+prev_year_income_taxable,4000000,前年の課税所得（住民税計算用・概算でOK）

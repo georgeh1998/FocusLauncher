@@ -1,0 +1,8 @@
+# 給与履歴入力フォーマット
+# 行頭が#の行は無視されます。
+# 支給年月: YYYY-MM 形式 (例: 2024-04)
+# 各項目は円単位の数値で入力してください。
+# 天引き済みの保険料や税金を入力すると、計算結果との答え合わせができます（空欄でも計算は可能です）。
+payment_date,base_salary,overtime_pay,commuting_allowance,housing_allowance,other_allowance,bonus,social_insurance_paid,tax_paid
+2024-01,300000,50000,10000,20000,0,0,,
+2024-02,300000,45000,10000,20000,0,0,,
