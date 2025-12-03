@@ -1,0 +1,19 @@
+# 税率・保険料率設定
+# 行頭が#の行は無視されます。
+# 料率は0.1 = 10%として入力してください。
+# 健康保険・厚生年金は「従業員負担分」のレートを入力してください（折半後のもの）。
+# 東京都・令和5年度基準などをデフォルトとしています。必要に応じて変更してください。
+category,name,rate,description
+health_insurance,rate_employee,0.0499,健康保険料率(東京都9.98%の折半=4.99%)
+welfare_pension,rate_employee,0.0915,厚生年金保険料率(18.3%の折半=9.15%)
+employment_insurance,rate_employee,0.006,雇用保険料率(一般の事業: 0.6%)
+kaigo_insurance,rate_employee,0.008,介護保険料率(1.6%の折半=0.8%・40歳以上のみ)
+residence_tax,rate_standard,0.10,住民税率(一律10%)
+income_tax,rate_bracket_1,0.05,所得税率(195万円以下)
+income_tax,rate_bracket_2,0.10,所得税率(195万-330万円)
+income_tax,rate_bracket_3,0.20,所得税率(330万-695万円)
+income_tax,rate_bracket_4,0.23,所得税率(695万-900万円)
+income_tax,rate_bracket_5,0.33,所得税率(900万-1800万円)
+income_tax,rate_bracket_6,0.40,所得税率(1800万-4000万円)
+income_tax,rate_bracket_7,0.45,所得税率(4000万円超)
+reconstruction_tax,rate,0.021,復興特別所得税(基準所得税額×2.1%)
