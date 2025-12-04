@@ -13,3 +13,14 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Python Tool Data
+input/*
+!input/*.template
+!input/.keep
+output/*
+!output/.keep
+
+# Python Artifacts
+__pycache__/
+*.pyc
