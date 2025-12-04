@@ -1,0 +1,50 @@
+# 給与支払履歴 (salary.toml)
+# このファイルをコピーして input/salary.toml を作成し、あなたの情報を入力してください。
+# 毎月の給与明細の内容を追記していくことで、税金の計算精度が上がります。
+
+# 1月分の給与
+[[payment]]
+# 支給年月 (YYYY-MM形式)
+month = "2024-01"
+
+# --- 支給の部 (額面) ---
+# 基本給 (円)
+base_salary = 300000
+
+# 残業手当 (円)
+overtime_pay = 50000
+
+# 通勤手当 (円) - 所得税の計算対象外になります（一定額まで）
+commuting_allowance = 10000
+
+# 住宅手当 (円)
+housing_allowance = 20000
+
+# その他手当 (円) - 役職手当など課税対象のもの
+other_allowance = 0
+
+# ボーナス/賞与 (円) - 支給された場合のみ入力 (0の場合は省略可)
+bonus = 0
+
+# --- 控除の部 (答え合わせ用) ---
+# 実際に天引きされた社会保険料の合計 (円)
+# 健康保険 + 厚生年金 + 雇用保険 (+ 介護保険)
+# 空欄または0の場合、計算結果との比較は行われません。
+social_insurance_paid = 54538
+
+# 実際に天引きされた所得税 (円)
+# 空欄または0の場合、計算結果との比較は行われません。
+tax_paid = 6181
+
+
+# 2月分の給与 (追記例)
+[[payment]]
+month = "2024-02"
+base_salary = 300000
+overtime_pay = 45000
+commuting_allowance = 10000
+housing_allowance = 20000
+other_allowance = 0
+bonus = 0
+social_insurance_paid = 54538
+tax_paid = 6000
